@@ -36,3 +36,25 @@ Write the code to make the test pass.
 Add a test case to handle invalid input, e.g., "1,,2" or "abcd".
 Refactor the code.
 
+Problem 3: Roman Numerals
+Objective: Write a program that converts an integer from 1 to 3999 into a Roman numeral. For example, 4 should return "IV", 42 should return "XLII", and 1994 should return "MCMXCIV."
+
+Steps:
+
+Write a test case to check if the program returns "I" for 1.
+Write the code to make the test pass.
+Add a test case to check if the program returns "II" for 2.
+Write the code to make the test pass.
+Add a test case to check if the program returns "IV" for 4.
+Write the code to make the test pass.
+Add a test case to check if the program returns "V" for 5.
+Write the code to make the test pass.
+Add a test case to check if the program returns "IX" for 9.
+Write the code to make the test pass.
+Add a test case to check if the program returns "X" for 10.
+Write the code to make the test pass.
+Add a test case for a composite number, e.g., 42 returns "XLII".
+Add a test case for a larger number, e.g., 1994 returns "MCMXCIV".
+Add a test case to reject numbers outside 1 to 3999, e.g., 0 or 4000.
+Refactor the code.
+
